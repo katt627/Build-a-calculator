@@ -140,6 +140,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="calculator.cpp" />
+    <ClCompile Include="print_int.cpp" />
     <ClCompile Include="print_vec.cpp" />
   </ItemGroup>
   <ItemGroup>

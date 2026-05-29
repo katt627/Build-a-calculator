@@ -3,6 +3,8 @@
 #include<vector>
 using namespace std;
 
+void print_int();
+
 void print_vec(vector<int> vec);
 
 #endif
